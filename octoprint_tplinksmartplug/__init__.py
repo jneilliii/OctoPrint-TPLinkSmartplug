@@ -422,7 +422,7 @@ class tplinksmartplugPlugin(octoprint.plugin.SettingsPlugin,
 					   "js/tplinksmartplug.js",
 					   "js/knockout-bootstrap.min.js",
 					   "js/ko.observableDictionary.js",
-					   "js/plotly-latest.min.js"],
+					   "js/plotly.min.js"],
 				'css': css}
 
 	# ~~ TemplatePlugin mixin
